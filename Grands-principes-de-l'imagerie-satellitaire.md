@@ -1,6 +1,6 @@
 Basé sur la note technique n°12 de janvier 2016: "Images, outils et produits satellitaires" 
 
-#Les familles de données satellites
+# Les familles de données satellites
 ## Grands principes:
 ### Les bandes spectrales 
 les bandes spectrales correspondent aux gammes de longueurs d’onde du rayonnement électromagnétique utilisées pour véhiculer l’information de la surface observée vers le capteur. Cette information concerne les propriétés de réflexion et/ou d’émission des surfaces observées. En pratique, on connait ces propriétés pour les grandes classes d’occupation du sol : la végétation, les sols nus, l’eau, etc. On parle alors de « signature spectrale » comme l’ensemble des propriétés dans les différentes gammes de longueurs d’onde (voir Figure 8 pour la végétation). Bien choisir les images satellite pour un problème donné implique avant tout de bien choisir les bandes spectrales capables de discriminer les types de surfaces de la zone d’étude en fonction de leurs signatures spectrales. Dans le domaine optique, les bandes utilisées sont le bleu, vert, rouge, proche infrarouge, moyen infrarouge et désignées par les lettres B, V, R, PIR, MIR. A noter que les bandes des différents capteurs n’ont pas exactement les mêmes gammes de longueurs d’onde. Dans le domaine des micro-ondes, les bandes de fréquence utilisées sont désignées habituellement par les lettres suivantes P, L, C, X, Ku, K,… en ordre décroissant de gamme de longueurs d’onde.
