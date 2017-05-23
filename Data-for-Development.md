@@ -1,0 +1,4 @@
+* http://data.afd.fr{:target="_blank"}
+* Humanitarian Data Exchange{:target="_blank"}
+* MPI popuplation par district base consolidée:lien{:target="_blank"}
+* Worldpop: explorer les densités de population à travers le monde: lien{:target="_blank"}
