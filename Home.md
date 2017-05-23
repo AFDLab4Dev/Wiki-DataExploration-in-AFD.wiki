@@ -3,26 +3,25 @@
 cette page vise à fournir une cartographie de l'ensemble des données disponibles sur la thématique du développement.
 
 #### Généraliste
-- data.afd.fr : http://data.afd.fr
-- Humanitarian Data Exchange:https://data.humdata.org/ 
-- MPI popuplation par district base consolidée: http://www.ophi.org.uk/multidimensional-poverty-index/mpi-2015/mpi-data/
-- Worldpop: explorer les densités de population à travers le monde: http://maps.worldpop.org.uk/#/
+- [data.afd.fr](http://data.afd.fr)
+- {Humanitarian Data Exchange](https://data.humdata.org/)
+- MPI popuplation par district base consolidée:[lien](http://www.ophi.org.uk/multidimensional-poverty-index/mpi-2015/mpi-data/)
+- Worldpop: explorer les densités de population à travers le monde: [lien](http://maps.worldpop.org.uk/)
 
 
 #### Géographique
-- map: http://www.openstreetmap.org/
-- Données OSM téléchargeables sur http://download.geofabrik.de/africa.html 
-- shapfile: http://www.naturalearthdata.com/downloads/10m-cultural-vectors/ ;  http://www.gadm.org/version2 
-- ESA Thematic Exploration platform: Explorer des données sur différents sujets: https://tep.eo.esa.int/
-- Sentinel Playground: Jouer avec les images satellites de l'ESA: http://apps.sentinel-hub.com/sentinel-playground/
+- (Open Street Map)[http://www.openstreetmap.org/]
+- Données OSM téléchargeables sur [http://download.geofabrik.de/africa.html](http://download.geofabrik.de/africa.html)
+- Repertoire de shapfile: [http://www.naturalearthdata.com/downloads](http://www.naturalearthdata.com/downloads) [http://www.gadm.org/version2](http://www.gadm.org/version2) 
+- ESA Thematic Exploration platform: [https://tep.eo.esa.int/](https://tep.eo.esa.int/)
+- [Sentinel Playground](http://apps.sentinel-hub.com/sentinel-playground/): Jouer avec les images satellites de l'ESA: 
 
 
 #### Infrastructures : 
-- Données d’infrastructures en Afrique : www.infrastructureafrica.org, plans des réseaux routiers, électriques, centrales, etc
 
 #### Urbain:
-- http://urbandata.unhabitat.org/
-- Portail de l'ESA sur l'urbain: https://urban-tep.eo.esa.int/#!thematic
+- [UN habitat](http://urbandata.unhabitat.org/)
+- Portail de l'ESA sur l'urbain: [https://urban-tep.eo.esa.int](https://urban-tep.eo.esa.int/#!thematic)
 
 #### Population
 - Estimation très fine à partir de données satellitaires : http://www.worldpop.org.uk
