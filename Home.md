@@ -1,5 +1,5 @@
 # Wiki #DataExploration in AFD
-WIKIIIIIIIIII
+
 cette page vise à fournir une cartographie de l'ensemble des données disponibles sur la thématique du développement.
 
 #### Généraliste
