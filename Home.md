@@ -3,8 +3,8 @@
 cette page vise à fournir une cartographie de l'ensemble des données disponibles sur la thématique du développement.
 
 #### Généraliste
-- [data.afd.fr](http://data.afd.fr)
-- {Humanitarian Data Exchange](https://data.humdata.org/)
+- [http://data.afd.fr](http://data.afd.fr)
+- [Humanitarian Data Exchange](https://data.humdata.org/)
 - MPI popuplation par district base consolidée:[lien](http://www.ophi.org.uk/multidimensional-poverty-index/mpi-2015/mpi-data/)
 - Worldpop: explorer les densités de population à travers le monde: [lien](http://maps.worldpop.org.uk/)
 
