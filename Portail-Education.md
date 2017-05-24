@@ -1,1 +1,1 @@
-- UNESCO données éducations: ISU - [http://data.uis.unesco.org](http://data.uis.unesco.org){:target="_blank"}. Base de données IIEP Pole de Dakar : [https://www.iipe-poledakar.org](https://www.iipe-poledakar.org/fr/indicateurs/base-dindicateurs){:target="_blank"}
+- UNESCO données éducations: ISU - [http://data.uis.unesco.org](http://data.uis.unesco.org). Base de données IIEP Pole de Dakar : [https://www.iipe-poledakar.org](https://www.iipe-poledakar.org/fr/indicateurs/base-dindicateurs)
