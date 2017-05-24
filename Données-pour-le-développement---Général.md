@@ -1,13 +1,13 @@
-* http://data.afd.fr{:target="_blank"}
-* Humanitarian Data Exchange{:target="_blank"}
-* MPI popuplation par district base consolidée:lien{:target="_blank"}
-* Worldpop: explorer les densités de population à travers le monde: lien{:target="_blank"}
-* Perception des conditions de vie, gouvernance, culture société: afrobarometer{:target="_blank"}
-* Geo-referencing Ethnic Power Relations : relations politiques entre ethnies - http://www.icr.ethz.ch/{:target="_blank"}
+* http://data.afd.fr
+* Humanitarian Data Exchange
+* MPI popuplation par district base consolidée
+* Worldpop: explorer les densités de population à travers le monde
+* Perception des conditions de vie, gouvernance, culture société: afrobarometer{
+* Geo-referencing Ethnic Power Relations : relations politiques entre ethnies - http://www.icr.ethz.ch/
 
 Sécurité Alimentaire:
 
-    Données fewsnet{:target="_blank"}: agrègent veille sur la sécurité alimentaire en Afrique,
+    Données fewsnet: agrègent veille sur la sécurité alimentaire en Afrique,
 
 Données de malnutrition:
 
