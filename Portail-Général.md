@@ -10,6 +10,7 @@
 
 #### Géographique
 - [Open Street Map](http://www.openstreetmap.org/)
+- Les Grands principes de l'imagerie satellite: https://github.com/AFDLab4Dev/Wiki-DataExploration-in-AFD/wiki/Grands-principes-de-l'imagerie-satellitaire
 - Données OSM téléchargeables sur [http://download.geofabrik.de/africa.html](http://download.geofabrik.de/africa.html)
 - Repertoire de shapefile: [http://www.naturalearthdata.com/downloads](http://www.naturalearthdata.com/downloads) [http://www.gadm.org/version2](http://www.gadm.org/version2)
 - ESA Thematic Exploration platform: [https://tep.eo.esa.int/](https://tep.eo.esa.int/)
